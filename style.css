@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 40px;
+    margin: 20px;
+}
+
+#about {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+.instagram-link {
+    display: inline-block;
+    background-color: #E4405F;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.instagram-icon {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.instagram-link:hover {
+    background-color: #C13584;
+}
+#contact {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+#contact h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#contact p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#contact ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#contact li {
+    margin-bottom: 15px;
+}
+
+.social-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: #e4e4e4;
+    transition: background-color 0.3s ease;
+}
+
+.social-link:hover {
+    background-color: #ddd;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+/* Dastlab hammasini yashiramiz */
+.content > div { display: none; }
+
+/* Tilga qarab ko‘rsatamiz */
+#uz:checked ~ .content .uz { display: block; }
+#ru:checked ~ .content .ru { display: block; }
+#en:checked ~ .content .en { display: block; }
+
+/* Dizayn uchun */
+.lang-switch {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+.lang-switch input { display: none; }
+.lang-switch label {
+  padding: 6px 10px;
+  background: #eee;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.lang-switch input:checked + label {
+  background: #333;
+  color: #fff;
+}
+/* Dastlab barcha tillarni yashiramiz */
+.content > div {
+  display: none;
+}
+
+/* Tanlangan tilni ko‘rsatamiz */
+#uz:checked ~ .content .uz {
+  display: block;
+}
+#ru:checked ~ .content .ru {
+  display: block;
+}
+#en:checked ~ .content .en {
+  display: block;
+}
+
+/* Til tanlash tugmalari */
+.lang-switch {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.lang-switch input {
+  display: none;
+}
+
+.lang-switch label {
+  padding: 6px 12px;
+  background: #eee;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.lang-switch input:checked + label {
+  background: #333;
+  color: #fff;
+}
+/* Dastlab barcha tillarni yashiramiz */
+.content > div {
+    display: none;
+}
+
+/* Tanlangan tilni ko‘rsatamiz */
+#uz:checked ~ .content .uz {
+    display: block;
+}
+#ru:checked ~ .content .ru {
+    display: block;
+}
+#en:checked ~ .content .en {
+    display: block;
+}
+
+/* Til tanlash tugmalari */
+.lang-switch {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.lang-switch input {
+    display: none;
+}
+
+.lang-switch label {
+    padding: 6px 12px;
+    background: #eee;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.lang-switch input:checked + label {
+    background: #333;
+    color: #fff;
+}
+
+
+    
+
+
+
+
+
